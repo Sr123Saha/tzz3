@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Импорт TXT-файла",
+    "description": "Проверить разбор строк с разделителем |",
+    "type": "type1",
+    "status": "new"
+  },
+  {
+    "title": "Импорт JSON-файла",
+    "description": "Проверить массив объектов",
+    "type": "type2",
+    "status": "processing"
+  },
+  {
+    "title": "Импорт CSV-файла",
+    "description": "Проверить заголовки и русские буквы",
+    "type": "type1",
+    "status": "done"
+  },
+  {
+    "title": "Логирование ошибок",
+    "description": "Просмотреть сообщения на странице upload",
+    "type": "type2",
+    "status": "new"
+  },
+  {
+    "title": "Демонстрация на защите",
+    "description": "Показать добавление, удаление и смену статуса",
+    "type": "type1",
+    "status": "processing"
+  }
+]

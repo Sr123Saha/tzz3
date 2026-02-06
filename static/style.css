@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 20px 25px;
+    border-radius: 6px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-top: 20px;
+}
+
+.form-block, .list-block {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 10px;
+}
+
+input[type="text"], select {
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    padding: 6px 10px;
+    margin-top: 5px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+#tasks-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px;
+    border-bottom: 1px solid #ddd;
+}
+
+.task-main {
+    max-width: 70%;
+}
+
+.task-main .sub {
+    display: block;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.task-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.message {
+    margin-top: 8px;
+    font-size: 0.9em;
+}
+
+.message.success {
+    color: green;
+}
+
+.message.error {
+    color: red;
+}
+
+.note {
+    margin-top: 20px;
+    font-size: 0.9em;
+    color: #555;
+}

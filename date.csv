@@ -1,0 +1,11 @@
+title,description,type,status
+Купить молоко,2 литра,type1,new
+Сделать проект,REST API + мини-сайт,type2,processing
+Подготовить документацию,Описание API и форматов файлов,type2,done
+Настроить окружение,Установить Python и Flask,type1,new
+Проверить страницу upload,Загрузить TXT и JSON,type1,processing
+Очистить тестовые данные,Удалить лишние задачи,type2,done
+Сделать бэкап,Скопировать файл tasks.db,type2,new
+Проверить 404 ошибки,Запросить несуществующий id,type1,processing
+Обновить статус задач,Пройти цикл new-processing-done,type1,done
+Сформировать отчёт,Скопировать текст в Word,type2,done

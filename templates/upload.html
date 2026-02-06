@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Загрузка задач из файла</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Загрузка задач из файла</h1>
+
+    <p>
+        Поддерживаемые форматы: <b>TXT</b>, <b>JSON</b>, <b>CSV</b>.<br>
+        Форматы файлов описаны ниже.
+    </p>
+
+    <form method="post" enctype="multipart/form-data">
+        <label>Выберите файл:
+            <input type="file" name="file" required>
+        </label>
+        <button type="submit">Загрузить</button>
+    </form>
+
+    {% if result %}
+        <div class="message {{ 'success' if result.added > 0 else 'error' }}">
+            Добавлено записей: {{ result.added }}.<br>
+            Отклонено записей: {{ result.failed }}.
+        </div>
+        {% if result.errors %}
+            <h3>Ошибки обработки:</h3>
+            <ul>
+                {% for e in result.errors %}
+                    <li>{{ e }}</li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+    {% endif %}
+
+    <hr>
+    <h2>Форматы файлов</h2>
+
+    <h3>1. TXT</h3>
+    <p>Каждая строка — одна задача:</p>
+    <pre>title|description|type|status</pre>
+    <p>Пример:</p>
+    <pre>Купить хлеб|Батон нарезной|type1|new
+Сделать отчёт|По практике API|type2|processing</pre>
+
+    <h3>2. JSON</h3>
+    <p>Массив объектов:</p>
+    <pre>[
+  {"title": "Задача 1", "description": "Тест", "type": "type1", "status": "new"},
+  {"title": "Задача 2", "description": "Тест 2", "type": "type2", "status": "processing"}
+]</pre>
+
+    <h3>3. CSV</h3>
+    <p>Первая строка — заголовки:</p>
+    <pre>title,description,type,status
+Купить молоко,2 литра,type1,new
+Сделать проект,REST API,type2,processing</pre>
+
+    <p><a href="{{ url_for('index') }}">Назад на главную</a></p>
+</div>
+</body>
+</html>

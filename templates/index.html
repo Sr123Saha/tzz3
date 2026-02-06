@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <title>Задачи</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h1>Задачи </h1>
+
+    <p>
+        <a href="{{ url_for('upload') }}">Загрузка задач из файла (TXT/JSON/CSV)</a>
+    </p>
+
+    <div class="form-block">
+        <h2>Добавить задачу</h2>
+        <form id="task-form">
+            <label>Название:
+                <input type="text" id="title" required>
+            </label>
+            <label>Описание:
+                <input type="text" id="description">
+            </label>
+            <label>Тип:
+                <select id="type">
+                    <option value="type1">Может подождать</option>
+                    <option value="type2">Важная</option>
+                </select>
+            </label>
+            <button type="submit">Создать</button>
+        </form>
+        <div id="form-message" class="message"></div>
+    </div>
+
+    <div class="list-block">
+        <h2>Список задач</h2>
+        <button id="reload-btn">Обновить список</button>
+        <ul id="tasks-list"></ul>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
